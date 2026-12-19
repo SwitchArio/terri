@@ -59,7 +59,7 @@ function initHeartsBackground() {
   const container = document.getElementById('hearts-bg');
   if (!container) return;
 
-  const symbols = ['❤️', '💕', '💖', '💗', '💓', '💞', '💝', '🌹', '✨'];
+  const symbols = ['❤️', '💕', '🐢', '💗', '🐝', '💞', '🌻', '✨', 'Terri'];
   let count = 0;
 
   function spawnHeart() {
